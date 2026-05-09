@@ -33,4 +33,4 @@ Daha sonra Console sekmesi açılarak çıktılar görülebilir.
 
 ## Site Linki
 
-Buraya GitHub Pages linki eklenecektir.
+https://yesilbudakmerve5-code.github.io/temel-JavaScript-dev8-/
